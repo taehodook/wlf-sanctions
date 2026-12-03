@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T03:42:06+09:00",
- "generated_at_kst": "2026.12.03. 03:42",
+ "generated_at": "2026-12-04T07:25:51+09:00",
+ "generated_at_kst": "2026.12.04. 07:25",
  "total": 28005,
  "by_source": {
   "OFAC": 19630,
@@ -10,35 +10,35 @@
  },
  "stale_sources": [],
  "last_change": {
-  "added": 1,
+  "added": 0,
   "removed": 0,
-  "modified": 1,
-  "total_before": 28003,
+  "modified": 0,
+  "total_before": 28004,
   "total_after": 28005
  },
  "source_status": [
   {
    "code": "OFAC",
    "count": 19630,
-   "collected_at": "2026-12-03",
+   "collected_at": "2026-12-04",
    "stale": false
   },
   {
    "code": "EU",
    "count": 6303,
-   "collected_at": "2026-12-03",
+   "collected_at": "2026-12-04",
    "stale": false
   },
   {
    "code": "UNSC",
    "count": 1008,
-   "collected_at": "2026-12-03",
+   "collected_at": "2026-12-04",
    "stale": false
   },
   {
    "code": "KoFIU",
    "count": 1064,
-   "collected_at": "2026-12-03",
+   "collected_at": "2026-12-04",
    "stale": false
   }
  ],
