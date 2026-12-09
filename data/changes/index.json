@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-09",
+  "added": 35,
+  "removed": 2,
+  "modified": 3,
+  "total": 28119,
+  "by_source": {
+   "OFAC": {
+    "added": 35,
+    "removed": 2,
+    "modified": 3
+   }
+  }
+ },
+ {
   "date": "2026-12-08",
   "added": 144,
   "removed": 63,
