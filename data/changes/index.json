@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-11",
+  "added": 6,
+  "removed": 4,
+  "modified": 2250,
+  "total": 28150,
+  "by_source": {
+   "EU": {
+    "added": 4,
+    "removed": 4,
+    "modified": 2236
+   },
+   "OFAC": {
+    "added": 2,
+    "removed": 0,
+    "modified": 5
+   },
+   "UNSC": {
+    "added": 0,
+    "removed": 0,
+    "modified": 9
+   }
+  }
+ },
+ {
   "date": "2026-12-10",
   "added": 82,
   "removed": 53,
