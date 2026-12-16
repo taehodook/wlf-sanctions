@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T02:10:50+09:00",
- "generated_at_kst": "2026.12.16. 02:10",
+ "generated_at": "2026-12-16T19:23:05+09:00",
+ "generated_at_kst": "2026.12.16. 19:23",
  "total": 28158,
  "by_source": {
   "OFAC": 19643,
@@ -10,10 +10,10 @@
  },
  "stale_sources": [],
  "last_change": {
-  "added": 8,
+  "added": 0,
   "removed": 0,
-  "modified": 1,
-  "total_before": 28149,
+  "modified": 0,
+  "total_before": 28157,
   "total_after": 28158
  },
  "source_status": [
