@@ -1,5 +1,5 @@
 {
- "total": 29699,
+ "total": 29698,
  "by_source": [
   [
    "OFAC",
@@ -11,7 +11,7 @@
   ],
   [
    "KoFIU",
-   1064
+   1063
   ],
   [
    "UNSC",
@@ -21,7 +21,7 @@
  "by_type": [
   [
    "Individual",
-   14262
+   14261
   ],
   [
    "Entity",
@@ -169,23 +169,23 @@
   ]
  ],
  "cross": {
+  "UNSC": {
+   "Individual": 733,
+   "Entity": 275
+  },
+  "KoFIU": {
+   "Individual": 597,
+   "Entity": 466
+  },
   "OFAC": {
    "Entity": 10116,
    "Individual": 7595,
    "Vessel": 1564,
    "Aircraft": 343
   },
-  "UNSC": {
-   "Individual": 733,
-   "Entity": 275
-  },
   "EU": {
    "Individual": 5336,
    "Entity": 2673
-  },
-  "KoFIU": {
-   "Entity": 466,
-   "Individual": 598
   }
  },
  "by_year": [
@@ -259,7 +259,7 @@
   ],
   [
    "2017",
-   423
+   422
   ],
   [
    "2018",
@@ -304,21 +304,11 @@
    "KoFIU",
    "UNSC"
   ],
-  "covered": 9675,
-  "total": 29699
+  "covered": 9674,
+  "total": 29698
  },
  "dob_known_ratio": 0.8835,
  "trend": [
-  [
-   "2026-09-17",
-   27694,
-   {
-    "OFAC": 19385,
-    "UNSC": 1011,
-    "EU": 6234,
-    "KoFIU": 1064
-   }
-  ],
   [
    "2026-09-18",
    27708,
@@ -1207,6 +1197,16 @@
     "UNSC": 1008,
     "EU": 8009,
     "KoFIU": 1064
+   }
+  ],
+  [
+   "2026-12-18",
+   29698,
+   {
+    "UNSC": 1008,
+    "KoFIU": 1063,
+    "OFAC": 19618,
+    "EU": 8009
    }
   ]
  ]
